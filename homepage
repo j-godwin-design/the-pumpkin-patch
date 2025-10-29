@@ -1,0 +1,36 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+   <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+   <title>
+      The Pumpkin Patch Babysitters
+   </title>
+   <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+  <header> 
+    <h1>
+      The Pumpkin Patch Babysitters
+    </h1> 
+    <nav> 
+      <a href="#importance">Importance</a>
+      <a href="#tips">Services</a> 
+      <a href="#resources">Resources</a> 
+    </nav> 
+  </header>
+  <section class="hero">
+    <img src="the-pumpkin-patch.png" alt="Pumpkin Patch Illistration">
+    <div class="hero-text">
+      <h2>Building Strong Connections Through Communication</h2>
+      <p>Clear communication ensures children receive the care, attention, and guidance they deserve.</p>
+      <a href="#tips" class="cta">Learn How to Communicate</a>
+    </div>
+  </section>
+  <section id="importance">
+    <h2>Why Communication is Key</h2>
+    <p>
+      Effective communication between parents, caregivers, and childcare providers is essential for
+      a child’s safety, development, and well-being. Sharing routines, preferences, and important
+      information ensures that children feel secure and nurtured.
+    </p>
+  </section>
